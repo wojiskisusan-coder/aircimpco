@@ -9,7 +9,7 @@ import {
   Monitor,
   Tablet,
 } from 'lucide-react';
-import { PRODUCTS } from '../data/siteConfig';
+import { useCatalog } from '../context/CatalogContext';
 import { Reveal, SuccessionWords } from '../components/MotionPrimitives';
 import { ProductVisualPlate } from '../components/ProductVisualPlate';
 import { Link } from '../components/Router';
@@ -20,17 +20,18 @@ interface ProductDetailPageProps {
 }
 
 export function ProductDetailPage({ slug }: ProductDetailPageProps) {
+  const { products } = useCatalog();
   const [copied, setCopied] = useState(false);
   const [viewportMode, setViewportMode] = useState<'desktop' | 'tablet'>('desktop');
 
-  const index = PRODUCTS.findIndex((p) => p.slug === slug);
+  const index = products.findIndex((p) => p.slug === slug);
   if (index === -1) {
     return <NotFoundPage />;
   }
 
-  const product = PRODUCTS[index];
-  const prevProduct = PRODUCTS[(index - 1 + PRODUCTS.length) % PRODUCTS.length];
-  const nextProduct = PRODUCTS[(index + 1) % PRODUCTS.length];
+  const product = products[index];
+  const prevProduct = products[(index - 1 + products.length) % products.length];
+  const nextProduct = products[(index + 1) % products.length];
 
   const handleCopy = async () => {
     try {
@@ -99,7 +100,7 @@ export function ProductDetailPage({ slug }: ProductDetailPageProps) {
 
           {/* Full-Width Live Interactive Product Landing Page Frame */}
           <Reveal delayMs={100} className="mt-12">
-            <div className="liquid-glass-light overflow-hidden rounded-3xl p-4 sm:p-5">
+            <div className="liquid-glass-light border-glow-trace overflow-hidden rounded-3xl p-4 sm:p-5">
               <div className="mb-3.5 flex flex-wrap items-center justify-between gap-3 px-1">
                 <div className="flex items-center gap-2 font-mono text-xs text-[#252932]">
                   <Globe className="h-3.5 w-3.5 text-[#525966]" />

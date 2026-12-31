@@ -13,10 +13,10 @@ import {
 } from 'lucide-react';
 import {
   PRODUCT_CATEGORIES,
-  PRODUCTS,
   ProductCategoryKey,
   ProductItem,
 } from '../data/siteConfig';
+import { useCatalog } from '../context/CatalogContext';
 import {
   EDITORIAL_EASE,
   ImageMaskReveal,
@@ -27,6 +27,7 @@ import { ProductVisualPlate } from '../components/ProductVisualPlate';
 import { Link } from '../components/Router';
 
 export function TechnologiesPage() {
+  const { products } = useCatalog();
   const [selectedCategory, setSelectedCategory] = useState<ProductCategoryKey>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [viewMode, setViewMode] = useState<'grid' | 'index'>('grid');
@@ -44,7 +45,7 @@ export function TechnologiesPage() {
 
   const activeCategoryMeta = PRODUCT_CATEGORIES.find((c) => c.key === selectedCategory)!;
 
-  const filteredProducts = PRODUCTS.filter((product) => {
+  const filteredProducts = products.filter((product) => {
     const matchesCategory =
       selectedCategory === 'all' || product.categories.includes(selectedCategory);
     const q = searchQuery.trim().toLowerCase();
@@ -103,8 +104,8 @@ export function TechnologiesPage() {
                   const categoryKey = category.key;
                   const count =
                     categoryKey === 'all'
-                      ? PRODUCTS.length
-                      : PRODUCTS.filter((p) => p.categories.includes(categoryKey)).length;
+                      ? products.length
+                      : products.filter((p) => p.categories.includes(categoryKey)).length;
                   const active = selectedCategory === categoryKey;
 
                   return (
@@ -204,7 +205,7 @@ export function TechnologiesPage() {
                     <ImageMaskReveal key={product.id} delayMs={Math.min(idx * 40, 240)}>
                       <SpotlightCard
                         tone="light"
-                        className="group flex h-full flex-col rounded-2xl border border-[#090a0e]/[0.1] bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[#090a0e]/24 hover:shadow-[0_26px_54px_-28px_rgba(9,10,14,0.22)]"
+                        className="border-glow-trace group flex h-full flex-col rounded-2xl border border-[#090a0e]/[0.1] bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[#090a0e]/24 hover:shadow-[0_26px_54px_-28px_rgba(9,10,14,0.22)]"
                       >
                         <button
                           type="button"

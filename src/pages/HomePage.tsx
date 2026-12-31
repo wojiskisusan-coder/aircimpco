@@ -5,10 +5,10 @@ import {
   CEO_PROFILE,
   CORPORATE_PILLARS,
   PRODUCT_CATEGORIES,
-  PRODUCTS,
   ProductCategoryKey,
   SITE_CONFIG,
 } from '../data/siteConfig';
+import { useCatalog } from '../context/CatalogContext';
 import { BrandLogo } from '../components/BrandLogo';
 import { HeroGlassArchitecture } from '../components/HeroGlassArchitecture';
 import {
@@ -25,12 +25,13 @@ import { Link } from '../components/Router';
 import { VerticalReelShowcase } from '../components/VerticalReelShowcase';
 
 export function HomePage() {
+  const { products } = useCatalog();
   const [activeCategory, setActiveCategory] = useState<ProductCategoryKey>('all');
 
   const filteredProducts =
     activeCategory === 'all'
-      ? PRODUCTS
-      : PRODUCTS.filter((p) => p.categories.includes(activeCategory));
+      ? products
+      : products.filter((p) => p.categories.includes(activeCategory));
 
   return (
     <div className="bg-[#f7f8fa] text-[#090a0e]">
@@ -114,7 +115,7 @@ export function HomePage() {
           <div className="flex flex-col items-start justify-between gap-4 border-t border-[#090a0e]/[0.09] pt-5 text-xs text-[#525966] sm:flex-row sm:items-center">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
               <span className="font-mono tabular-nums font-medium text-[#090a0e]">
-                {String(PRODUCTS.length).padStart(2, '0')} Published Technologies
+                {String(products.length).padStart(2, '0')} Published Technologies
               </span>
               <span aria-hidden="true" className="text-[#090a0e]/25">
                 ·
@@ -178,7 +179,7 @@ export function HomePage() {
                   to="/technologies"
                   className="text-xs font-medium text-zinc-300 underline decoration-white/25 underline-offset-4 transition-colors hover:text-white whitespace-nowrap"
                 >
-                  Explore all {PRODUCTS.length} technologies
+                  Explore all {products.length} technologies
                 </Link>
               </div>
             </Reveal>
@@ -255,7 +256,7 @@ export function HomePage() {
                   <ImageMaskReveal delayMs={Math.min(index * 40, 240)} className="h-full">
                     <SpotlightCard
                       tone="light"
-                      className="group flex h-full flex-col rounded-2xl border border-[#090a0e]/[0.1] bg-[#fafbfc] transition-all duration-300 hover:-translate-y-1 hover:border-[#090a0e]/25 hover:bg-white hover:shadow-[0_24px_48px_-26px_rgba(9,10,14,0.2)]"
+                      className="border-glow-trace group flex h-full flex-col rounded-2xl border border-[#090a0e]/[0.1] bg-[#fafbfc] transition-all duration-300 hover:-translate-y-1 hover:border-[#090a0e]/25 hover:bg-white hover:shadow-[0_24px_48px_-26px_rgba(9,10,14,0.2)]"
                     >
                       <Link
                         to={`/technologies/${product.slug}`}
@@ -322,7 +323,7 @@ export function HomePage() {
 
           <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-[#090a0e]/[0.08] pt-8 sm:flex-row sm:items-center">
             <p className="text-xs text-[#525966]">
-              Showing {filteredProducts.length} of {PRODUCTS.length} published deployments.
+              Showing {filteredProducts.length} of {products.length} published deployments.
             </p>
             <Link
               to="/technologies"
@@ -386,7 +387,7 @@ export function HomePage() {
           <Reveal>
             <SpotlightCard
               tone="light"
-              className="grid grid-cols-1 overflow-hidden rounded-3xl border border-[#090a0e]/[0.09] bg-white shadow-[0_28px_64px_-34px_rgba(9,10,14,0.2)] lg:grid-cols-12 items-stretch"
+              className="border-glow-trace grid grid-cols-1 overflow-hidden rounded-3xl border border-[#090a0e]/[0.09] bg-white shadow-[0_28px_64px_-34px_rgba(9,10,14,0.2)] lg:grid-cols-12 items-stretch"
             >
               <div className="relative z-10 lg:col-span-5 bg-[#121316]">
                 <picture className="block h-full w-full">

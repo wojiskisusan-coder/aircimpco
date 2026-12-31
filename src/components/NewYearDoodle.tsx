@@ -416,7 +416,7 @@ export function NewYearDoodle() {
           transition={{ duration: 0.55, ease: EDITORIAL_EASE }}
           className="relative z-20 mx-auto mb-8 w-full max-w-[1280px] px-6 lg:mb-10"
         >
-        <div className="liquid-glass-light group relative flex flex-col gap-4 overflow-hidden rounded-2xl p-3.5 sm:flex-row sm:items-center sm:justify-between sm:p-4">
+        <div className="liquid-glass-light border-glow-trace group relative flex flex-col gap-4 overflow-hidden rounded-2xl p-3.5 sm:flex-row sm:items-center sm:justify-between sm:p-4">
           {/* Interactive Doodle Plate */}
           <button
             type="button"

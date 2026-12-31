@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, ArrowUpRight, Lock, MousePointerClick } from 'lucide-react';
-import { PRODUCTS, ProductItem } from '../data/siteConfig';
+import { ProductItem } from '../data/siteConfig';
+import { useCatalog } from '../context/CatalogContext';
 import { EDITORIAL_EASE } from './MotionPrimitives';
 import { ProductVisualPlate } from './ProductVisualPlate';
 import { Link } from './Router';
@@ -18,9 +19,12 @@ const FEATURED_SLUGS = [
  * landing pages of four flagship AIRCIMPco deployments with optional interactive browse mode.
  */
 export function VerticalReelShowcase() {
-  const reelProducts: ProductItem[] = FEATURED_SLUGS.map((slug) =>
-    PRODUCTS.find((p) => p.slug === slug)
+  const { products } = useCatalog();
+  const featuredMatches: ProductItem[] = FEATURED_SLUGS.map((slug) =>
+    products.find((p) => p.slug === slug)
   ).filter(Boolean) as ProductItem[];
+  const reelProducts: ProductItem[] =
+    featuredMatches.length > 0 ? featuredMatches : products.slice(0, 4);
 
   const [activeIndex, setActiveIndex] = useState(0);
   const [interactive, setInteractive] = useState(false);
@@ -166,7 +170,7 @@ export function VerticalReelShowcase() {
 
           {/* Right Sticky Live Embedded Viewport Stage */}
           <div className="lg:col-span-8 lg:sticky lg:top-24">
-            <div className="liquid-glass-light overflow-hidden rounded-3xl p-4 sm:p-5">
+            <div className="liquid-glass-light border-glow-trace overflow-hidden rounded-3xl p-4 sm:p-5">
               {/* Switcher Toolbar */}
               <div className="mb-3.5 flex flex-wrap items-center justify-between gap-2 px-1">
                 <div className="flex items-center gap-1">

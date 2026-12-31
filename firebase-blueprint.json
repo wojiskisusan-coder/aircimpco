@@ -1,0 +1,295 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "A published website, software platform, or tool showcased in the AIRCIMPco ecosystem.",
+      "type": "object",
+      "properties": {
+        "index": {
+          "type": "string",
+          "description": "Display sequence number such as 01, 02, 03.",
+          "minLength": 1,
+          "maxLength": 4,
+          "pattern": "^[0-9]{1,4}$"
+        },
+        "slug": {
+          "type": "string",
+          "description": "URL-safe identifier used for /technologies/{slug}.",
+          "minLength": 2,
+          "maxLength": 80,
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "name": {
+          "type": "string",
+          "description": "Official product or website name.",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "url": {
+          "type": "string",
+          "description": "Live HTTPS or HTTP URL of the deployed website.",
+          "minLength": 8,
+          "maxLength": 500,
+          "pattern": "^https?://.+"
+        },
+        "displayDomain": {
+          "type": "string",
+          "description": "Clean domain string displayed in UI cards.",
+          "minLength": 3,
+          "maxLength": 180
+        },
+        "categoryLabel": {
+          "type": "string",
+          "description": "Human-readable category subtitle.",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "categories": {
+          "type": "array",
+          "description": "Filter category keys (bounded list of up to 5 keys)."
+        },
+        "summary": {
+          "type": "string",
+          "description": "Concise single-sentence card summary.",
+          "minLength": 5,
+          "maxLength": 360
+        },
+        "overview": {
+          "type": "string",
+          "description": "Full editorial product overview shown on detail pages.",
+          "minLength": 10,
+          "maxLength": 2000
+        },
+        "architectureFocus": {
+          "type": "array",
+          "description": "Core architectural capability labels (bounded list of up to 8 items)."
+        },
+        "platform": {
+          "type": "string",
+          "description": "Deployment platform type.",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "embeddable": {
+          "type": "boolean",
+          "description": "Whether the URL can be embedded directly in an iframe preview."
+        },
+        "embedNote": {
+          "type": "string",
+          "description": "Optional note displayed when iframe embedding is disabled.",
+          "maxLength": 300
+        },
+        "statusNote": {
+          "type": "string",
+          "description": "Short factual deployment status note.",
+          "minLength": 2,
+          "maxLength": 300
+        },
+        "visualPattern": {
+          "type": "string",
+          "description": "Visual accent pattern key.",
+          "enum": ["gateway", "chat", "agent", "portfolio", "grading", "relay", "builder", "automation"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp."
+        }
+      },
+      "required": [
+        "index",
+        "slug",
+        "name",
+        "url",
+        "displayDomain",
+        "categoryLabel",
+        "categories",
+        "summary",
+        "overview",
+        "architectureFocus",
+        "platform",
+        "embeddable",
+        "statusNote",
+        "visualPattern",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ProjectInquiry": {
+      "title": "ProjectInquiry",
+      "description": "A project engineering inquiry submitted through Build With Us.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Submitter name or organization.",
+          "minLength": 2,
+          "maxLength": 140
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Submitter contact email address.",
+          "minLength": 5,
+          "maxLength": 180,
+          "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+        },
+        "projectTitle": {
+          "type": "string",
+          "description": "Concise working title of the requested project.",
+          "minLength": 2,
+          "maxLength": 160
+        },
+        "category": {
+          "type": "string",
+          "description": "Selected project category.",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "scope": {
+          "type": "string",
+          "description": "Estimated engagement scope.",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed project description.",
+          "minLength": 20,
+          "maxLength": 4000
+        },
+        "requirements": {
+          "type": "string",
+          "description": "Optional technical constraints or notes.",
+          "maxLength": 2500
+        },
+        "attachedFileNames": {
+          "type": "array",
+          "description": "Optional list of referenced local filenames (bounded to 10 items)."
+        },
+        "status": {
+          "type": "string",
+          "description": "Admin workflow state.",
+          "enum": ["new", "validated", "in_review", "approved", "archived"]
+        },
+        "adminNotes": {
+          "type": "string",
+          "description": "Internal review and validation notes maintained by admins.",
+          "maxLength": 2000
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server submission timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp."
+        }
+      },
+      "required": [
+        "name",
+        "email",
+        "projectTitle",
+        "category",
+        "scope",
+        "description",
+        "requirements",
+        "attachedFileNames",
+        "status",
+        "adminNotes",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ContactInquiry": {
+      "title": "ContactInquiry",
+      "description": "A general or corporate correspondence message submitted via Contact.",
+      "type": "object",
+      "properties": {
+        "department": {
+          "type": "string",
+          "description": "Selected inquiry routing department label.",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "name": {
+          "type": "string",
+          "description": "Sender full name.",
+          "minLength": 2,
+          "maxLength": 140
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Sender reply email address.",
+          "minLength": 5,
+          "maxLength": 180,
+          "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+        },
+        "organization": {
+          "type": "string",
+          "description": "Optional organization name.",
+          "maxLength": 160
+        },
+        "message": {
+          "type": "string",
+          "description": "Message body.",
+          "minLength": 15,
+          "maxLength": 4000
+        },
+        "status": {
+          "type": "string",
+          "description": "Admin workflow state.",
+          "enum": ["new", "validated", "in_review", "approved", "archived"]
+        },
+        "adminNotes": {
+          "type": "string",
+          "description": "Internal review notes maintained by admins.",
+          "maxLength": 2000
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server submission timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp."
+        }
+      },
+      "required": [
+        "department",
+        "name",
+        "email",
+        "organization",
+        "message",
+        "status",
+        "adminNotes",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Publicly readable catalog of AIRCIMPco websites and software tools; writes restricted to verified admins."
+    },
+    "/project_inquiries/{inquiryId}": {
+      "schema": { "$ref": "#/entities/ProjectInquiry" },
+      "description": "Publicly submittable project engineering briefs; read, list, update, and delete strictly restricted to verified admins."
+    },
+    "/contact_inquiries/{inquiryId}": {
+      "schema": { "$ref": "#/entities/ContactInquiry" },
+      "description": "Publicly submittable corporate correspondence; read, list, update, and delete strictly restricted to verified admins."
+    }
+  }
+}

@@ -5,8 +5,8 @@ import { CONTACT_DEPARTMENTS, SITE_CONFIG } from '../data/siteConfig';
 import {
   formatBriefText,
   SubmissionResult,
-  submitJsonInquiry,
 } from '../services/formIntegration';
+import { submitContactInquiryToFirestore } from '../services/firestoreService';
 import { BriefFallbackPanel } from '../components/BriefFallbackPanel';
 import { EDITORIAL_EASE, Reveal, SuccessionWords } from '../components/MotionPrimitives';
 
@@ -31,7 +31,7 @@ const CONTACT_FAQ = [
   },
   {
     q: 'How are inquiry briefs handled on this site?',
-    a: 'Validated inquiries can be copied to your clipboard or downloaded as a clean text brief directly from the submission summary panel until automated email routing is enabled.',
+    a: 'Validated inquiries are received directly inside the AIRCIMPco admin review queue with a reference ID for tracking and follow-up.',
   },
 ];
 
@@ -79,19 +79,27 @@ export function ContactPage() {
     if (Object.keys(validationErrors).length > 0) return;
 
     setSubmitting(true);
-    const outcome = await submitJsonInquiry(
-      SITE_CONFIG.integrations.contactInquiryEndpoint,
-      {
+    try {
+      const submissionId = await submitContactInquiryToFirestore({
         department: activeDepartment.label,
         name: name.trim(),
         email: email.trim(),
         organization: organization.trim(),
         message: message.trim(),
-      },
-      'corporate contact inquiries'
-    );
-    setSubmitting(false);
-    setResult(outcome);
+      });
+      setResult({
+        status: 'submitted',
+        message: `Your message has been delivered to AIRCIMPco (Reference ID: ${submissionId.slice(0, 8).toUpperCase()}).`,
+      });
+    } catch {
+      setResult({
+        status: 'error',
+        message:
+          'We could not confirm delivery right now. Please copy or download your message summary below so nothing is lost.',
+      });
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -286,22 +294,14 @@ export function ContactPage() {
 
                     <div className="flex flex-col gap-4 border-t border-[#090a0e]/[0.08] pt-6 sm:flex-row sm:items-center sm:justify-between">
                       <p className="text-xs text-[#6e7585]">
-                        {SITE_CONFIG.integrations.contactInquiryEndpoint
-                          ? 'Messages route directly to AIRCIMPco.'
-                          : 'Validated drafts export cleanly as a copyable or downloadable brief.'}
+                        Messages are delivered directly to the AIRCIMPco admin review queue.
                       </p>
                       <button
                         type="submit"
                         disabled={submitting}
                         className="shimmer-btn inline-flex min-h-[46px] shrink-0 items-center justify-center gap-2 rounded-xl bg-[#090a0e] px-7 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1e222b] disabled:opacity-60 whitespace-nowrap"
                       >
-                        <span>
-                          {submitting
-                            ? 'Sending...'
-                            : SITE_CONFIG.integrations.contactInquiryEndpoint
-                              ? 'Send Message'
-                              : 'Prepare Message Brief'}
-                        </span>
+                        <span>{submitting ? 'Sending...' : 'Send Message'}</span>
                         <ArrowRight className="h-4 w-4" />
                       </button>
                     </div>

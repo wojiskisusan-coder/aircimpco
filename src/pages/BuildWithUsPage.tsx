@@ -9,8 +9,8 @@ import {
 import {
   formatBriefText,
   SubmissionResult,
-  submitJsonInquiry,
 } from '../services/formIntegration';
+import { submitProjectInquiryToFirestore } from '../services/firestoreService';
 import { BriefFallbackPanel } from '../components/BriefFallbackPanel';
 import { EDITORIAL_EASE, Reveal, SuccessionWords } from '../components/MotionPrimitives';
 
@@ -41,7 +41,7 @@ export function BuildWithUsPage() {
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState<SubmissionResult | null>(null);
 
-  const endpointConfigured = Boolean(SITE_CONFIG.integrations.businessInquiryEndpoint);
+  const endpointConfigured = true;
 
   const handleFileSelect = (event: React.ChangeEvent<HTMLInputElement>) => {
     const files = Array.from(event.target.files || []);
@@ -103,9 +103,8 @@ export function BuildWithUsPage() {
     }
 
     setSubmitting(true);
-    const outcome = await submitJsonInquiry(
-      SITE_CONFIG.integrations.businessInquiryEndpoint,
-      {
+    try {
+      const submissionId = await submitProjectInquiryToFirestore({
         name: name.trim(),
         email: email.trim(),
         projectTitle: projectTitle.trim(),
@@ -114,11 +113,20 @@ export function BuildWithUsPage() {
         description: description.trim(),
         requirements: requirements.trim(),
         attachedFileNames: attachedFiles,
-      },
-      'business project inquiries'
-    );
-    setSubmitting(false);
-    setResult(outcome);
+      });
+      setResult({
+        status: 'submitted',
+        message: `Your project brief has been received and stored securely for review (Reference ID: ${submissionId.slice(0, 8).toUpperCase()}).`,
+      });
+    } catch {
+      setResult({
+        status: 'error',
+        message:
+          'We could not confirm delivery right now. Your project brief is preserved below — please copy or download it so nothing is lost.',
+      });
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (

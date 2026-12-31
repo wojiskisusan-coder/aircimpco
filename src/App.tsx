@@ -1,9 +1,12 @@
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
+import { ErrorBoundary } from './components/ErrorBoundary';
 import { Footer } from './components/Footer';
 import { EDITORIAL_EASE, ScrollProgressRail } from './components/MotionPrimitives';
 import { Navbar } from './components/Navbar';
 import { RouterProvider, useRouter } from './components/Router';
+import { CatalogProvider } from './context/CatalogContext';
 import { AboutPage } from './pages/AboutPage';
+import { AdminPage } from './pages/AdminPage';
 import { BuildWithUsPage } from './pages/BuildWithUsPage';
 import { ContactPage } from './pages/ContactPage';
 import { HomePage } from './pages/HomePage';
@@ -32,6 +35,8 @@ function AppRoutes() {
     content = <BuildWithUsPage />;
   } else if (path === '/contact') {
     content = <ContactPage />;
+  } else if (path === '/admin') {
+    content = <AdminPage />;
   }
 
   return (
@@ -58,10 +63,14 @@ function AppRoutes() {
 
 export default function App() {
   return (
-    <MotionConfig reducedMotion="user">
-      <RouterProvider>
-        <AppRoutes />
-      </RouterProvider>
-    </MotionConfig>
+    <ErrorBoundary>
+      <MotionConfig reducedMotion="user">
+        <CatalogProvider>
+          <RouterProvider>
+            <AppRoutes />
+          </RouterProvider>
+        </CatalogProvider>
+      </MotionConfig>
+    </ErrorBoundary>
   );
 }
