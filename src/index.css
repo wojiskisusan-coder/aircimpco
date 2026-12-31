@@ -1,0 +1,336 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-alabaster: #f7f8fa;
+  --color-porcelain: #ffffff;
+  --color-mist: #eef0f4;
+  --color-silver-edge: #d8dce4;
+  --color-ink: #090a0e;
+  --color-graphite: #252932;
+  --color-steel: #525966;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f7f8fa;
+    color: #090a0e;
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    min-height: 100svh;
+    background-color: #f7f8fa;
+    color: #090a0e;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline: none;
+  }
+
+  :focus-visible {
+    outline: 2px solid #090a0e;
+    outline-offset: 2px;
+  }
+
+  .dark-surface :focus-visible {
+    outline-color: rgba(255, 255, 255, 0.85);
+  }
+}
+
+/* Sharp Logo Rendering — avoid GPU layer promotion which blurs small scaled PNGs */
+.brand-logo-crisp {
+  image-rendering: auto;
+}
+
+/* Architectural Light Canvas Ambient Caustics (Strictly Monochrome Silver/Platinum) */
+.hero-alabaster-atmosphere {
+  background:
+    radial-gradient(ellipse 72% 54% at 18% 12%, rgba(255, 255, 255, 0.98) 0%, transparent 65%),
+    radial-gradient(ellipse 58% 48% at 84% 18%, rgba(210, 216, 228, 0.55) 0%, transparent 68%),
+    radial-gradient(ellipse 68% 44% at 52% 96%, rgba(224, 228, 236, 0.5) 0%, transparent 72%),
+    linear-gradient(180deg, #fafbfc 0%, #f3f5f8 58%, #f7f8fa 100%);
+}
+
+/* Precision Architectural Line Grids */
+.arch-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(9, 10, 14, 0.042) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(9, 10, 14, 0.042) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(ellipse 84% 72% at 50% 34%, #000 28%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 84% 72% at 50% 34%, #000 28%, transparent 100%);
+}
+
+.arch-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 78% 72% at 50% 36%, #000 32%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 78% 72% at 50% 36%, #000 32%, transparent 100%);
+}
+
+/* Subtle Dotted Coordinate Backdrop */
+.dot-matrix-light {
+  background-image: radial-gradient(rgba(9, 10, 14, 0.09) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Liquid Glass Morphism — Light Studio Precision */
+.liquid-glass-light {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(247, 249, 252, 0.68) 100%
+  );
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  border: 1px solid rgba(9, 10, 14, 0.08);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.96),
+    inset 0 -1px 0 0 rgba(9, 10, 14, 0.03),
+    0 20px 50px -28px rgba(9, 10, 14, 0.16),
+    0 2px 10px -4px rgba(9, 10, 14, 0.06);
+}
+
+.liquid-glass-nav-light {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(9, 10, 14, 0.09);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.98),
+    0 18px 46px -22px rgba(9, 10, 14, 0.18),
+    0 2px 8px -2px rgba(9, 10, 14, 0.05);
+}
+
+.liquid-glass-dark {
+  background: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0.025) 100%
+  );
+  backdrop-filter: blur(22px) saturate(120%);
+  -webkit-backdrop-filter: blur(22px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.14),
+    0 26px 60px -28px rgba(0, 0, 0, 0.82);
+}
+
+/* Interactive Pointer-Tracked Spotlight Card */
+.spotlight-card {
+  position: relative;
+  overflow: hidden;
+  --mx: 50%;
+  --my: 50%;
+}
+
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    420px circle at var(--mx) var(--my),
+    rgba(195, 203, 218, 0.34) 0%,
+    rgba(255, 255, 255, 0.2) 34%,
+    transparent 68%
+  );
+  transition: opacity 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 1;
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}
+
+.spotlight-card-dark::before {
+  background: radial-gradient(
+    420px circle at var(--mx) var(--my),
+    rgba(255, 255, 255, 0.12) 0%,
+    transparent 64%
+  );
+}
+
+/* Restrained Text Outline Glow */
+.text-outline-silver {
+  color: transparent;
+  -webkit-text-stroke: 0.8px rgba(9, 10, 14, 0.34);
+  background: linear-gradient(175deg, #090a0e 0%, #2c313d 55%, #697184 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  padding-right: 0.06em;
+}
+
+.text-outline-light {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.48);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(182, 188, 200, 0.52) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.text-platinum-gradient {
+  background: linear-gradient(160deg, #090a0e 0%, #303540 52%, #687082 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-silver-gradient {
+  background: linear-gradient(180deg, #ffffff 0%, #d2d6df 65%, #8a91a1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Restrained Shimmer Sweep */
+.shimmer-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-125%) skewX(-16deg);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.34) 50%,
+    transparent 100%
+  );
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.shimmer-btn:hover::after {
+  transform: translateX(125%) skewX(-16deg);
+}
+
+.shimmer-btn-light::after {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(9, 10, 14, 0.14) 50%,
+    transparent 100%
+  );
+}
+
+/* Ambient Horizontal Light Horizon for Dark Interlude */
+.obsidian-horizon-arc {
+  position: absolute;
+  left: 50%;
+  top: -12%;
+  width: min(1240px, 155vw);
+  aspect-ratio: 2.3 / 1;
+  transform: translateX(-50%);
+  border-radius: 9999px 9999px 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+  background: radial-gradient(
+    ellipse 60% 48% at 50% 0%,
+    rgba(220, 226, 238, 0.16) 0%,
+    rgba(160, 168, 184, 0.05) 45%,
+    transparent 74%
+  );
+  box-shadow: 0 -20px 90px -16px rgba(255, 255, 255, 0.18);
+  pointer-events: none;
+}
+
+/* Subtle Architectural Light Arc for Light Hero */
+.alabaster-orbital-ring {
+  border-radius: 9999px;
+  border: 1px solid rgba(9, 10, 14, 0.065);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 0 80px -30px rgba(9, 10, 14, 0.08);
+}
+
+/* Refined Floating Keyframe for Layered Glass Planes */
+@keyframes glassDriftSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-14deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(-12.5deg);
+  }
+}
+
+@keyframes glassDriftMid {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(-2.5deg);
+  }
+}
+
+.drift-slow {
+  animation: glassDriftSlow 9s ease-in-out infinite;
+}
+
+.drift-mid {
+  animation: glassDriftMid 7.5s ease-in-out infinite;
+}
+
+/* Subtle Shimmer Line Traveling along Hairline */
+@keyframes scanlineTravel {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(350%);
+  }
+}
+
+.hairline-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.hairline-shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 28%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(9, 10, 14, 0.42), transparent);
+  animation: scanlineTravel 4.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+}
+
+.hairline-shimmer-light::after {
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.72), transparent);
+}
+
+/* Progressive Reduced Motion Compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .drift-slow,
+  .drift-mid,
+  .hairline-shimmer::after,
+  .shimmer-btn::after {
+    animation: none !important;
+    transition: none !important;
+    display: none;
+  }
+}

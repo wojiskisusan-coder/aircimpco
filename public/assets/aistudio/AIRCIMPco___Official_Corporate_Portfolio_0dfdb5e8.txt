@@ -1,0 +1,655 @@
+﻿AIRCIMPco — Official Corporate Portfolio & Digital Headquarters
+
+1. Project Overview
+
+Build a world-class, premium, enterprise-grade corporate website for AIRCIMPco.
+
+Company: AIRCIMPco
+Full Name: Artificial Intelligence Research, Collaboration, Integration, Migration Corporation Limited.
+Website Type: Official Corporate Portfolio, Technology Showcase & Business Inquiry Platform.
+
+Primary Brand Statement:
+
+Innovating Future of Software Development by Artificial Intelligence.
+
+AIRCIMPco is an independent technology organization focused on artificial intelligence, software development, AI-powered products, infrastructure, integrations, developer platforms, and experimental technologies.
+
+The website must establish AIRCIMPco as a serious technology company with a recognizable corporate identity, an impressive technology portfolio, and a professional public presence.
+
+This is NOT a template-based startup landing page. Create a complete corporate digital experience.
+
+---
+
+2. Brand Identity & Official Logo
+
+Use the uploaded official AIRCIMPco logo as the primary and authoritative brand asset.
+
+Logo processing requirements
+
+- Preserve the original logo's exact symbol, typography, proportions, and visual identity.
+- Remove the black background and produce a genuinely transparent PNG/WebP version.
+- Sharpen and upscale the original image for professional high-resolution usage.
+- Do not redraw, reinterpret, distort, recolor, or replace the logo.
+- Preserve its original monochromatic identity.
+- Generate suitable transparent variants for dark and light backgrounds only when necessary.
+- Maintain consistent logo proportions across navigation, footer, loading screens, and other brand placements.
+
+IMPORTANT: The uploaded logo is the official brand identity. Do not generate an alternative logo.
+
+---
+
+3. Visual Design Direction
+
+Create a sophisticated visual identity inspired by:
+
+- Anthropic — minimalist corporate presentation.
+- Apple — precision, typography, spacing, and transitions.
+- OpenAI — modern AI company identity.
+- Linear — refined product presentation and interactions.
+- Vercel — developer-oriented simplicity.
+- Premium independent technology research companies.
+
+Core design language
+
+- Predominantly black, white, charcoal, and sophisticated grayscale.
+- Subtle silver and neutral gradient accents.
+- High-quality typography.
+- Generous whitespace.
+- Carefully balanced layouts.
+- Sophisticated image compositions.
+- Editorial-style content sections.
+- Premium product showcase cards.
+
+Avoid:
+
+- Cartoon-like illustrations.
+- Excessive neon colors.
+- Generic AI-generated gradients everywhere.
+- Cheap-looking SaaS templates.
+- Unnecessary visual clutter.
+- Excessive rounded cards.
+- Fake statistics and fabricated achievements.
+
+Required visual effects
+
+Implement these effects thoughtfully and consistently:
+
+1. Liquid Glass Morphism — transparent surfaces, sophisticated blur, layered glass effects.
+2. Shimmer Effects — subtle moving highlights on selected elements.
+3. Gradient Glow — restrained gradient illumination around important interactive elements.
+4. Text Outline Glow — elegant gradient outlines and controlled text illumination.
+5. VRT (Vertical Reel Transition) — smooth vertical reel-style section and content transitions.
+6. Premium Page Transitions — fluid transitions between pages and sections.
+7. Progressive Blur Loading — content gradually transitions from blurred to sharp.
+8. Succession Animations — elements appear progressively in a coordinated sequence.
+9. Micro-interactions — polished hover, click, focus, and scrolling interactions.
+10. Scroll-triggered animations — elegant entrance effects without compromising performance.
+11. Glass Navigation — translucent, floating navigation with background blur.
+12. Image Reveal Animations — smooth image loading and reveal effects.
+
+Animations must feel premium, controlled, and intentional. Never sacrifice readability or performance for visual effects.
+
+---
+
+3.1 AI Slop Prevention & Design Integrity Protocol
+
+<priority>CRITICAL — NON-NEGOTIABLE</priority>
+
+The website must NOT look, feel, or behave like a generic AI-generated website.
+
+AI-generated design clichés, repetitive layouts, artificial corporate language, and meaningless visual decoration are strictly prohibited.
+
+The objective is to produce a genuinely art-directed, professionally engineered corporate website that looks like it was designed and developed by an experienced international product design and engineering team.
+
+A. Anti-Template Rules
+
+NEVER:
+
+- Use generic AI SaaS landing page templates.
+- Reproduce the same card layout across every section.
+- Make every section look like a collection of rounded rectangular containers.
+- Use oversized headings without a clear typographic purpose.
+- Add random floating spheres, glowing blobs, abstract orbs, or decorative particles simply to fill empty space.
+- Use excessive purple-blue-pink gradients.
+- Add meaningless code snippets, fake dashboards, or fabricated terminal interfaces.
+- Place random icons beside every heading.
+- Use generic AI-generated illustrations as substitutes for authentic company imagery.
+- Add unnecessary badges such as "Next Generation", "Powered by Innovation", or "Revolutionary AI" everywhere.
+- Use artificial glassmorphism on every single element.
+- Make the website look like a Lovable, Bolt, or generic AI website-builder default output.
+
+B. Authentic Art Direction
+
+Every major section must have its own visual composition while remaining consistent with the AIRCIMPco brand identity.
+
+Use a combination of:
+
+- Editorial layouts.
+- Asymmetric compositions.
+- Carefully controlled whitespace.
+- Large photographic compositions.
+- Premium typography.
+- Distinctive section transitions.
+- Intentional visual hierarchy.
+- Custom-designed product presentations.
+- Realistic product screenshots.
+- Carefully balanced light and dark surfaces.
+
+Do not repeat the same composition simply because it is easier to generate.
+
+Every design decision must have a purpose.
+
+C. Human-Level Copywriting
+
+All website content must read like professional corporate communication written and reviewed by an experienced human copywriter.
+
+Strictly prohibit:
+
+- Repetitive AI-style introductions.
+- Empty corporate buzzwords.
+- Unsubstantiated superlatives.
+- Excessive use of words such as revolutionary, groundbreaking, seamless, cutting-edge, futuristic, and next-generation.
+- Repeated sentence structures across different sections.
+- Generic descriptions that could belong to any technology company.
+- Fake company history, fabricated milestones, and imaginary achievements.
+
+Write concise, meaningful, specific content.
+
+Use the actual identity, products, philosophy, and information supplied for AIRCIMPco.
+
+If information is missing, use clearly identifiable placeholders rather than inventing facts.
+
+D. Authentic Visual Assets
+
+Visual authenticity is mandatory.
+
+- Use the actual uploaded company logo.
+- Use genuine photographs of company personnel when supplied.
+- Use actual screenshots of AIRCIMPco products.
+- Use real product interfaces instead of imaginary dashboards.
+- Use appropriate professional photography for corporate imagery.
+- Maintain consistency in image quality, composition, and visual treatment.
+
+Do not generate fake employees, fake office photographs, fake product interfaces, or fictional customer testimonials.
+
+If a visual asset is unavailable, use an intentional, minimal placeholder rather than pretending it is real.
+
+E. No Fake Functionality
+
+Every interactive element must have a legitimate purpose and working behavior.
+
+Prohibited:
+
+- Nonfunctional buttons.
+- Fake loading screens.
+- Fake live statistics.
+- Imaginary user counts.
+- Decorative forms that do not submit.
+- Buttons that lead nowhere.
+- Fake product status indicators.
+- Simulated testimonials.
+- Fake notifications.
+- Artificially animated dashboards pretending to show live data.
+
+Never simulate a successful backend operation without actually completing it.
+
+If an integration is not configured, clearly indicate that it requires configuration.
+
+F. Anti-Overdesign Rules
+
+Premium does not mean excessive.
+
+- Do not animate everything.
+- Do not add glass effects everywhere.
+- Do not use glow effects on every heading.
+- Do not make every element float.
+- Do not use excessive scroll-triggered reveals.
+- Do not introduce unnecessary page transitions.
+- Do not compromise readability for visual experimentation.
+- Do not use animations that distract from the actual content.
+
+Use visual effects selectively to create hierarchy and atmosphere.
+
+G. Design Consistency & Quality Control
+
+Establish a proper design system containing:
+
+- Typography scale.
+- Spacing system.
+- Color tokens.
+- Border treatments.
+- Shadow and blur definitions.
+- Animation timing.
+- Component behavior.
+- Responsive breakpoints.
+- Image presentation rules.
+
+Maintain consistent design decisions across all pages without making every page visually identical.
+
+H. Mandatory AI Slop Audit
+
+Before declaring the website complete, perform a dedicated AI Slop Audit.
+
+Review every page and ask:
+
+1. Does this look like a generic AI website template?
+2. Are there repetitive sections or unnecessarily identical cards?
+3. Are there meaningless decorative elements?
+4. Is any content generic, repetitive, or artificially exaggerated?
+5. Are all displayed product images authentic?
+6. Are all claims and company details verifiable?
+7. Does every animation contribute to the experience?
+8. Are all interactive components genuinely functional?
+9. Does the design communicate AIRCIMPco's actual brand identity?
+10. Would this website look credible beside established international technology companies?
+
+If any answer reveals a quality problem, redesign or correct that part.
+
+Final rule: Do not optimize for how much AI-generated design you can produce. Optimize for how convincingly human-directed, intentional, authentic, and professionally engineered the final website feels.
+
+This protocol takes priority over decorative design preferences whenever the two conflict.
+
+---
+
+4. Landing Page — Hero Section
+
+Create an extraordinary opening experience.
+
+Main headline:
+
+Innovating Future of Software Development by Artificial Intelligence.
+
+Supporting text:
+
+"Engineering intelligent technologies, building transformative software, and developing the infrastructure that powers tomorrow's digital experiences."
+
+Primary CTA: Explore Our Technologies
+Secondary CTA: Discover AIRCIMPco
+
+Include:
+
+- Official AIRCIMPco logo.
+- Sophisticated animated visual composition.
+- Abstract representations of AI, software engineering, intelligent systems, and interconnected technologies.
+- High-quality visual assets.
+- Elegant typography with carefully controlled animation.
+- Subtle gradient illumination.
+- Premium scroll indicator.
+
+The first viewport must immediately communicate the identity of a serious technology corporation.
+
+---
+
+5. Company Introduction
+
+Section heading:
+
+Beyond Software. Building Intelligent Possibilities.
+
+Introduce AIRCIMPco as an organization working across artificial intelligence, software engineering, technology research, product development, integration, and digital infrastructure.
+
+Present the company's philosophy, vision, mission, and development principles.
+
+Include:
+
+- About AIRCIMPco.
+- Our Vision.
+- Our Mission.
+- Our Philosophy.
+- Research & Development.
+- Innovation & Engineering.
+
+Company motto:
+
+"Curiosity Brings Knowledge."
+
+Do not invent historical milestones, registration details, financial information, partnerships, or corporate achievements.
+
+---
+
+6. Leadership & Main Office
+
+Section heading:
+
+The People Behind AIRCIMPco.
+
+Create a sophisticated executive and organizational directory.
+
+Leadership
+
+Display the current CEO with:
+
+- Professional portrait.
+- Full name.
+- Official designation.
+- Short biography.
+- Areas of responsibility.
+- Optional professional links.
+
+Main Office Members
+
+Create individual profiles for the company's main office members.
+
+Each profile should support:
+
+- Photograph.
+- Full name.
+- Official position.
+- Department.
+- Short biography.
+- Professional contact or social links where appropriate.
+
+Use premium portrait layouts with elegant hover interactions.
+
+IMPORTANT:
+
+I will provide the actual personnel information, official positions, and photographs separately.
+
+Until then, create clearly identifiable editable placeholders. Never invent employee identities, portraits, credentials, or positions.
+
+---
+
+7. Technology & Product Portfolio
+
+Section heading:
+
+Our Technology Ecosystem.
+
+Showcase our currently available technology products in a premium, organized product directory.
+
+Display website-based products initially. The architecture must also support future APKs, desktop applications, APIs, developer tools, and other software products.
+
+Current Products
+
+01. Opencimpco API Gateway
+Website: https://opencimpco.lovable.app
+
+Category: AI Infrastructure / API Gateway.
+
+02. Cortex Chats
+Website: https://cortex-chats.ai.studio
+
+Category: AI Chat Platform.
+
+03. Cortex Agent Development Platform
+Website: https://cortex-agent-harness-beta.vercel.app
+
+Category: AI Development Infrastructure / Agent Platform.
+
+04. AIRCIMPco Portfolio
+Website: https://tasnim-ruddy.vercel.app
+
+Category: Corporate / Personal Portfolio.
+
+05. GraderLabs
+Website: https://graderlabs.vercel.app
+
+Category: Educational Technology / Grading Platform.
+
+06. AirHub RelayLine Chats
+Website: https://air-hub-chats.vercel.app
+
+Category: Communication / Messaging Platform.
+
+07. Opencimpco AI Builder
+Website: https://open-matrix.lovable.app
+
+Category: AI Application Development.
+
+08. VibeAgent WhatsApp Bot
+Website: https://vibe-agent.ai.studio
+
+Category: AI Automation / Messaging.
+
+Product showcase requirements
+
+Each product must have:
+
+- Product name.
+- Actual product logo or screenshot.
+- Short description.
+- Category.
+- Visit Product button.
+- Optional Learn More page.
+- Product status, only when verified.
+- Responsive product preview.
+
+Use real product screenshots wherever available.
+
+Do not invent screenshots, product features, user counts, ratings, or performance statistics.
+
+Create a beautiful responsive grid with premium hover effects, subtle elevation, glass surfaces, and animated image transitions.
+
+All eight products must be displayed.
+
+Future product architecture
+
+Prepare expandable categories:
+
+- Web Applications.
+- Android Applications (APK).
+- Desktop Software.
+- AI Infrastructure.
+- APIs & Developer Tools.
+- Experimental Technologies.
+
+Only publish actual available products. Keep future categories ready for expansion without presenting unfinished products as released.
+
+---
+
+8. Build With AIRCIMPco
+
+Section heading:
+
+Have an Idea? Let's Engineer It.
+
+Create a dedicated business inquiry section for individuals, startups, organizations, and businesses interested in developing software with AIRCIMPco.
+
+Allow visitors to submit:
+
+- Personal or business name.
+- Email address.
+- Project title.
+- Project category.
+- Project description.
+- Requirements.
+- Estimated project scope.
+- Additional attachments, if supported.
+
+Include categories such as:
+
+- Website Development.
+- Mobile Application Development.
+- AI Integration.
+- AI Agent Development.
+- API & Infrastructure.
+- Custom Software.
+- Automation.
+- Other.
+
+CTA: Discuss Your Project.
+
+Clearly communicate that submissions are inquiries, not guaranteed project acceptance or delivery commitments.
+
+---
+
+9. Community & Suggestions Forum
+
+Create a custom-designed public community and suggestion submission experience.
+
+Section heading:
+
+Your Ideas Matter.
+
+Allow visitors to:
+
+- Suggest new products.
+- Recommend improvements.
+- Report bugs.
+- Submit feature requests.
+- Share business collaboration ideas.
+- Propose experimental technologies.
+- Send general feedback.
+
+Google Forms integration
+
+I will provide the Google Forms URL.
+
+Implement a professionally designed custom frontend that matches the AIRCIMPco website.
+
+The experience should:
+
+- Present custom-designed form fields.
+- Validate inputs.
+- Provide clear submission feedback.
+- Integrate with the supplied Google Forms endpoint appropriately.
+- Avoid claiming a submission succeeded unless Google Forms confirms it.
+
+The forum must look like a native part of the website, not an embedded generic Google Forms page.
+
+Keep the integration modular so it can later be replaced by a fully custom backend and database.
+
+---
+
+10. Contact & Corporate Inquiry
+
+Create a premium contact section.
+
+Include:
+
+- Official inquiry email: [I WILL PROVIDE].
+- General inquiries.
+- Business collaboration.
+- Product development inquiries.
+- Technical support routing where applicable.
+- Social and professional links (when supplied).
+
+Use a sophisticated contact form with clear validation and submission states.
+
+Never invent an official email address, phone number, or physical office address.
+
+---
+
+11. Navigation & Website Architecture
+
+Implement the following navigation:
+
+- Home
+- About
+- Leadership
+- Technologies
+- Build With Us
+- Community
+- Contact
+
+Create dedicated pages where appropriate rather than forcing every piece of content into one enormous landing page.
+
+Suggested routes:
+
+- /
+- /about
+- /leadership
+- /technologies
+- /technologies/[product]
+- /build-with-us
+- /community
+- /contact
+
+The navigation should be responsive, elegant, and easy to use on desktop, tablets, and mobile devices.
+
+---
+
+12. Footer
+
+Create a sophisticated corporate footer featuring:
+
+- Official transparent AIRCIMPco logo.
+- Short company description.
+- Navigation links.
+- Product directory.
+- Business inquiry link.
+- Community link.
+- Official contact information.
+- Copyright notice with dynamically updated year.
+
+Use the brand's monochromatic identity.
+
+---
+
+13. Technical & Performance Requirements
+
+The website must be production-quality.
+
+Requirements:
+
+- Responsive design across desktop, tablet, and mobile.
+- SEO-friendly architecture.
+- Semantic HTML.
+- Accessibility-conscious interactions.
+- Optimized images and modern image formats.
+- Lazy loading.
+- Smooth scrolling.
+- Efficient animation implementation.
+- Reusable components.
+- Maintainable code architecture.
+- Functional navigation.
+- Working external product links.
+- Proper form validation.
+- Loading, success, and error states.
+- Custom 404 page.
+- Appropriate metadata and social sharing previews.
+
+Prioritize performance even with sophisticated visual effects.
+
+Respect reduced-motion preferences and avoid heavy animations on low-powered devices.
+
+Do not create fake buttons or decorative controls that appear functional but do nothing.
+
+---
+
+14. Execution Instructions — IMPORTANT
+
+This project must be developed as an actual professional website, not merely a static design mockup.
+
+Follow these instructions:
+
+1. Inspect the uploaded official AIRCIMPco logo.
+2. Establish the brand's visual identity around the original logo.
+3. Create the complete website architecture.
+4. Build the landing page and all major sections.
+5. Implement the product directory with all eight supplied products.
+6. Build the leadership and office directory using editable placeholders until actual information is supplied.
+7. Implement business inquiry and community form interfaces.
+8. Prepare all sections for the additional images, inspirations, and information I will provide.
+9. Ensure the website works across devices.
+10. Test every navigation item, product link, interaction, and supported form workflow.
+11. Perform the complete AI Slop Prevention Audit described in Section 3.1.
+12. Correct generic, repetitive, artificial, or poorly executed design before final delivery.
+
+Additional assets I will provide
+
+The following information will arrive separately:
+
+- Landing page design inspiration/reference screenshots.
+- CEO and main office members' names, positions, and photographs.
+- Official inquiry email.
+- Google Forms link.
+- Additional company information and assets.
+
+DO NOT fabricate these missing details.
+
+Build the architecture so these assets can be integrated without redesigning the entire website.
+
+Final Quality Standard
+
+The finished website should feel like the official digital headquarters of an ambitious AI and software engineering corporation.
+
+It should communicate credibility, innovation, engineering capability, and a recognizable corporate identity.
+
+The objective is not to make an ordinary beautiful website. The objective is to establish AIRCIMPco's professional digital identity.
+
+The website must be visually distinctive, authentic, technically reliable, and professionally engineered.
+
+Build something that could confidently sit alongside the websites of established international technology companies.
+
+No AI slop. No generic templates. No fake sophistication. Only intentional, high-quality design and engineering.

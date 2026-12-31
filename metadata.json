@@ -1,0 +1,6 @@
+{
+  "name": "AIRCIMPco",
+  "description": "Official corporate portfolio and digital headquarters of AIRCIMPco — Artificial Intelligence Research, Collaboration, Integration, Migration Corporation Limited.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
